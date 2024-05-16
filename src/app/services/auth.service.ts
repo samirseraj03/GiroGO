@@ -43,15 +43,15 @@ export class AuthService {
     }
     }
 
-    signUp(credentials: { email; password }) {
+    signUp(credentials:  { email : any; password : any}) {
     return this.supabase.auth.signUp(credentials)
     }
 
-    signIn(credentials: { email; password }) {
+    signIn(credentials: { email : any; password : any}) {
     return this.supabase.auth.signInWithPassword(credentials)
     }
 
-    sendPwReset(email) {
+    sendPwReset(email : any) {
     return this.supabase.auth.resetPasswordForEmail(email)
     }
 
