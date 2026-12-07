@@ -21,11 +21,11 @@
     "@angular/platform-browser": "^21.2.27",
     "@angular/platform-browser-dynamic": "^21.2.27",
     "@angular/router": "^21.2.27",
-    "@capacitor/app": "5.0.7",
-    "@capacitor/core": "5.6.0",
-    "@capacitor/haptics": "5.0.7",
-    "@capacitor/keyboard": "5.0.8",
-    "@capacitor/status-bar": "5.0.7",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/keyboard": "8.0.6",
+    "@capacitor/status-bar": "8.0.4",
     "@ionic/angular": "^9.0.15",
     "@supabase/supabase-js": "^2.39.6",
     "azure-maps-control": "^2.0.31",
@@ -48,7 +48,7 @@
     "@angular/cli": "^21.2.32",
     "@angular/compiler-cli": "^21.2.27",
     "@angular/language-service": "^21.2.27",
-    "@capacitor/cli": "5.6.0",
+    "@capacitor/cli": "8.6.3",
     "@ionic/angular-toolkit": "^9.0.0",
     "@types/jasmine": "~5.1.0",
     "@typescript-eslint/eslint-plugin": "^8.33.1",
@@ -73,6 +73,9 @@
     "websocket-driver": "^0.8.0",
     "supabase": {
       "tar": "7.5.24"
+    },
+    "@capacitor/cli": {
+      "tar": "8.1.4"
     }
   }
 }
