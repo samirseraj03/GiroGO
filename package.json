@@ -70,6 +70,9 @@
   },
   "description": "An Ionic project",
   "overrides": {
-    "websocket-driver": "^0.8.0"
+    "websocket-driver": "^0.8.0",
+    "supabase": {
+      "tar": "7.5.24"
+    }
   }
 }
