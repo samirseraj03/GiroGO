@@ -70,5 +70,8 @@
     "supabase": "^1.142.2",
     "typescript": "~5.2.2"
   },
-  "description": "An Ionic project"
+  "description": "An Ionic project",
+  "overrides": {
+    "websocket-driver": "^0.8.0"
+  }
 }
